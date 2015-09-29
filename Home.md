@@ -1,0 +1,3 @@
+Welcome to the SAIRCO-2 wiki!
+
+Sistema de Asignación Inteligente de Recursos de COmputo (SAIRCO) es un sistema creado por la Universidad Tecnológica de Bolívar que le permitirá a la misma gestionar todas las reservas de equipos y salones de cómputo, teniendo en cuenta las necesidades de los usuarios tanto día y hora de la reserva como hardware y software que vaya a necesitar de una manera ágil, óptima y segura. Permite gestionar una actualización de hardware o software y así mismo debe permitir generar un inventario actualizado de todo el hardware y software de los equipos de cómputo ligados a SAIRCO.
